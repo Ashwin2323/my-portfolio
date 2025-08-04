@@ -1,0 +1,26 @@
+[
+  {
+    "title": "IntelliLearn",
+    "imageSrc": "projects/intellilearn.png",
+    "description": "This is an online learning platform designed for students and tutors.",
+    "skills": ["React", "Express", "Node"],
+    "demo": "https://intellilearn-7iut.onrender.com/",
+    "source": "https://github.com/Ashwin2323/IntelliLearn"
+  },
+  {
+    "title": "Foodie",
+    "imageSrc": "projects/foodie.png",
+    "description": "Foodie is a online food ordering app designed for restaurants to make their presence online.",
+    "skills": ["React", "Express", "Typescript", "Sass"],
+    "demo": "https://foodie-qnwk.onrender.com",
+    "source": "https://github.com/Ashwin2323/foodie"
+  },
+  {
+    "title": "Sidcup Golf",
+    "imageSrc": "projects/sidcup.png",
+    "description": "This is a replica of a Golf company named Sidcup.",
+    "skills": ["HTML", "CSS", "Javascript"],
+    "demo": "https://ashwin2323.github.io/Sidcup-Golf/",
+    "source": "https://github.com/Ashwin2323/Sidcup-Golf"
+  }
+]
